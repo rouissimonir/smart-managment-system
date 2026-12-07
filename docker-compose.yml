@@ -41,8 +41,8 @@ services:
     depends_on:
       - backend
     ports:
-      # Override with UI_HOST_PORT if 18088 is busy.
-      - "${UI_HOST_PORT:-18088}:80"
+      # Override with UI_HOST_PORT if the default is busy.
+      - "${UI_HOST_PORT:-18188}:80"
 
 volumes:
   db-data:
