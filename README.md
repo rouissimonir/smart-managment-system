@@ -48,13 +48,21 @@ flowchart TD
 ## Quick start
 
 ```bash
-export JWT_SECRET="$(openssl rand -base64 32)"
-docker compose --profile demo up --build
+./scripts/start.sh
 ```
+
+The script checks Docker, generates a `JWT_SECRET` when you have not set one, and runs `docker compose --profile demo up --build`. Pass extra flags through (for example `./scripts/start.sh -d` for detached). You can also set values in a `.env` copied from `.env.example`.
 
 - UI: http://localhost:8088
 - API: http://localhost:8080
 - Sign in with `manager@local` / `manager123`
+
+Equivalent by hand:
+
+```bash
+export JWT_SECRET="$(openssl rand -base64 32)"
+docker compose --profile demo up --build
+```
 
 The demo profile loads two customers, two projects, one assigned task, and the policy files under `backend/src/main/resources/demo/`. Ingestion finishes in the background. Leave `OPENAI_API_KEY` empty for the offline client, or set it for `text-embedding-3-small` and `gpt-4o-mini`.
 
