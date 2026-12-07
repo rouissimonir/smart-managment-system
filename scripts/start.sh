@@ -42,11 +42,16 @@ fi
 export JWT_SECRET
 export OPENAI_API_KEY="${OPENAI_API_KEY:-}"
 export DEMO_SEED="${DEMO_SEED:-true}"
+export API_HOST_PORT="${API_HOST_PORT:-18080}"
+export UI_HOST_PORT="${UI_HOST_PORT:-18088}"
+export DB_HOST_PORT="${DB_HOST_PORT:-5433}"
 
 echo "Building and starting the demo profile..."
-echo "  UI  http://localhost:8088"
-echo "  API http://localhost:8080"
+echo "  UI  http://localhost:${UI_HOST_PORT}"
+echo "  API http://localhost:${API_HOST_PORT}"
+echo "  DB  localhost:${DB_HOST_PORT}"
 echo "  Sign in: manager@local / manager123"
+echo "Override busy ports with API_HOST_PORT / UI_HOST_PORT / DB_HOST_PORT."
 echo
 
 exec docker compose --profile demo up --build "$@"

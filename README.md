@@ -53,9 +53,11 @@ flowchart TD
 
 The script checks Docker, generates a `JWT_SECRET` when you have not set one, and runs `docker compose --profile demo up --build`. Pass extra flags through (for example `./scripts/start.sh -d` for detached). You can also set values in a `.env` copied from `.env.example`.
 
-- UI: http://localhost:8088
-- API: http://localhost:8080
+- UI: http://localhost:18088
+- API: http://localhost:18080
 - Sign in with `manager@local` / `manager123`
+
+Host ports default to **18080** (API) and **18088** (UI) so they do not collide with a typical local app on 8080. Override with `API_HOST_PORT` / `UI_HOST_PORT` / `DB_HOST_PORT` (or values in `.env`). Inside the containers the API still listens on 8080; only the published host ports change. Local `./mvnw spring-boot:run` and the Angular proxy still use `localhost:8080`.
 
 Equivalent by hand:
 
@@ -143,9 +145,12 @@ An earlier run on the same seed, before lexemes were OR-ed and while the smoke-t
 
 ```bash
 python3 eval/score.py --self-test
-python3 eval/score.py --base http://localhost:8080 --mode KEYWORD --k 5
-python3 eval/score.py --base http://localhost:8080 --mode HYBRID --k 5
+python3 eval/score.py --base http://localhost:18080 --mode KEYWORD --k 5
+python3 eval/score.py --base http://localhost:18080 --mode HYBRID --k 5
 ```
+
+Use `--base http://localhost:8080` when the API is `./mvnw spring-boot:run` instead of Compose.
+
 
 ## Tests and CI
 
