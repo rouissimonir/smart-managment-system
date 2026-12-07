@@ -6,6 +6,7 @@ policy documents and no OPENAI_API_KEY.
 """
 
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -13,8 +14,8 @@ import urllib.parse
 import urllib.request
 
 
-API = "http://localhost:8080"
-UI = "http://localhost:8088"
+API = "http://localhost:" + os.environ.get("API_HOST_PORT", "18080")
+UI = "http://localhost:" + os.environ.get("UI_HOST_PORT", "18088")
 PHRASE = "zephyr quartz invoice 4821"
 
 

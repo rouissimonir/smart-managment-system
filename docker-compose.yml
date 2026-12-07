@@ -8,7 +8,7 @@ services:
       POSTGRES_PASSWORD: smartmgmt
     ports:
       # Host 5432 is often taken by a native Postgres install; use 5433 outside.
-      - "5433:5432"
+      - "${DB_HOST_PORT:-5433}:5432"
     volumes:
       - db-data:/var/lib/postgresql/data
     healthcheck:
@@ -32,7 +32,8 @@ services:
       db:
         condition: service_healthy
     ports:
-      - "8080:8080"
+      # 8080 is often taken by another local app; override with API_HOST_PORT.
+      - "${API_HOST_PORT:-18080}:8080"
 
   frontend:
     profiles: ["demo"]
@@ -40,7 +41,8 @@ services:
     depends_on:
       - backend
     ports:
-      - "8088:80"
+      # Override with UI_HOST_PORT if 18088 is busy.
+      - "${UI_HOST_PORT:-18088}:80"
 
 volumes:
   db-data:
