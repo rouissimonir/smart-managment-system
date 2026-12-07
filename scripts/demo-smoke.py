@@ -15,7 +15,7 @@ import urllib.request
 
 
 API = "http://localhost:" + os.environ.get("API_HOST_PORT", "18080")
-UI = "http://localhost:" + os.environ.get("UI_HOST_PORT", "18088")
+UI = "http://localhost:" + os.environ.get("UI_HOST_PORT", "18188")
 PHRASE = "zephyr quartz invoice 4821"
 
 
