@@ -1,0 +1,28 @@
+{
+  "id": "hafs-tanzil-uthmani-1.1",
+  "version": "1.1",
+  "riwayah": "hafs",
+  "publisher": "Tanzil Project",
+  "sourceURL": "https://tanzil.net",
+  "downloadURL": "https://tanzil.net/pub/download/index.php",
+  "rights": "CC BY 3.0, verbatim copies only. Changing the text is not allowed.",
+  "attribution": "Tanzil Quran Text (Uthmani, Version 1.1), Copyright (C) 2007-2021 Tanzil Project, License: Creative Commons Attribution 3.0, https://tanzil.net",
+  "checksum": "aa0bf9278a177a12e6d9bef621ce37a1d24fa35168b5ae9c13ebcbe01e3686cf",
+  "verseNumbering": "Kufan / Hafs, 6236 ayahs",
+  "font": "System Arabic font pending a verified KFGQPC file from the publisher",
+  "reviewerSignOff": null,
+  "reviewStatus": "Imported from Tanzil with checksums. Qualified reviewer sign-off is still required before release.",
+  "capabilities": {
+    "manualPractice": true,
+    "voiceTracking": true,
+    "referenceAudio": false,
+    "pronunciationFeedback": false
+  },
+  "tilawaReference": {
+    "version": "ref-v6-45",
+    "sha256": "09d628ac59dde4dd5f2c6cb159a3019f1ac95761c012d2eea347991aadc8ee08",
+    "source": "Tanzil Uthmani, as packed by Tilawa v6"
+  },
+  "unmatchedDisplayWords": 448,
+  "ayahCount": 6236
+}

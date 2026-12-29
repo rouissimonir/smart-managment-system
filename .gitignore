@@ -24,3 +24,8 @@ __pycache__/
 backend/target/
 frontend/dist/
 frontend/.angular/
+
+# Xcode
+ios/**/xcuserdata/
+ios/**/DerivedData/
+*.xcuserstate

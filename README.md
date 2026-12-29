@@ -1,5 +1,7 @@
 # Smart Management System
 
+The native iPhone and iPad revision app **Wasl** lives in [`ios/`](ios/README.md). The sections below describe the existing project workspace.
+
 [![ci](https://github.com/rouissimonir/smart-managment-system/actions/workflows/ci.yml/badge.svg)](https://github.com/rouissimonir/smart-managment-system/actions/workflows/ci.yml)
 
 A project workspace where the assistant answers from **this application's data**, not from a generic chat model.

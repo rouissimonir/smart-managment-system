@@ -1,0 +1,15 @@
+{
+  "originHash" : "eca773c04be1e9826276d61744e1760b59162360f4625e58522573643f35a89a",
+  "pins" : [
+    {
+      "identity" : "tilawa",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/yazinsai/tilawa",
+      "state" : {
+        "revision" : "303064c98f3e0035a935f7eb7883effc75db336b",
+        "version" : "3.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
