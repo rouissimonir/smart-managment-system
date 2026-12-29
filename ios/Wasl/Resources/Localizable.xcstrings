@@ -1,0 +1,32 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Today" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "اليوم" } } } },
+    "Practice" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "تدرّب" } } } },
+    "Review" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "المراجعة" } } } },
+    "Settings" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "الإعدادات" } } } },
+    "Start" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "ابدأ" } } } },
+    "Resume" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "تابع" } } } },
+    "Choose a passage" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "اختر مقطعًا" } } } },
+    "Hint" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "تلميح" } } } },
+    "Save place" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "احفظ الموضع" } } } },
+    "Reveal" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "اكشف" } } } },
+    "Finish" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "إنهاء" } } } },
+    "Close" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "إغلاق" } } } },
+    "Pause" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "إيقاف مؤقت" } } } },
+    "Covered continuation" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "التكملة مغطاة" } } } },
+    "Support Wasl" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "دعم وَصْل" } } } },
+    "Practice without microphone" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "تدرّب من دون ميكروفون" } } } },
+    "Follow my recitation" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "تابع تلاوتي" } } } },
+    "I remembered" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "تذكّرت" } } } },
+    "Practice again" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "أعد التدرّب" } } } },
+    "Which riwayah do you read?" : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "أي رواية تقرأ؟" } } } },
+    "Remember what comes next." : { "localizations" : { "ar" : { "stringUnit" : { "state" : "translated", "value" : "تذكّر ما يلي الآية." } } } },
+    "Wasl is free. If it helps your revision, you can make a one-time contribution toward development. Every feature is available whether you contribute or not." : {
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "وَصْل مجاني. إذا أعانك على المراجعة، يمكنك دعم تطويره بمساهمة اختيارية لمرة واحدة. جميع الميزات متاحة للجميع." } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

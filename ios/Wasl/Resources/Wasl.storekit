@@ -1,0 +1,63 @@
+{
+  "identifier" : "WaslTips",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "wasl.tip.small",
+      "localizations" : [
+        {
+          "description" : "Optional one-time support for Wasl development.",
+          "displayName" : "Small support",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "دعم اختياري لمرة واحدة لتطوير وَصْل.",
+          "displayName" : "دعم صغير",
+          "locale" : "ar"
+        }
+      ],
+      "productID" : "wasl.tip.small",
+      "referenceName" : "Small support",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "wasl.tip.medium",
+      "localizations" : [
+        {
+          "description" : "Optional one-time support for Wasl development.",
+          "displayName" : "Medium support",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "wasl.tip.medium",
+      "referenceName" : "Medium support",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "wasl.tip.large",
+      "localizations" : [
+        {
+          "description" : "Optional one-time support for Wasl development.",
+          "displayName" : "Large support",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "wasl.tip.large",
+      "referenceName" : "Large support",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : []
+}
