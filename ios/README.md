@@ -16,7 +16,7 @@ Qalun is not enabled. No verified Qalun edition with redistribution rights and r
 
 ## Setup
 
-Requires macOS and Xcode with an iOS 17 or later SDK. This project was prepared for the iOS 17 deployment target. Verify the installed Xcode before archiving.
+Requires macOS and Xcode with an iOS 17 or later SDK. This project was prepared for the iOS 17 deployment target. It was built and tested with Xcode 27.2 and the iOS 27.2 simulator SDK. Verify the installed Xcode before archiving.
 
 ```bash
 cd ios
@@ -57,7 +57,7 @@ cd ios
 xcodebuild test -project Wasl.xcodeproj -scheme Wasl -destination 'platform=iOS Simulator,name=iPhone 27.2'
 ```
 
-Unit tests cover scheduling, attempt classification, hint skipping, and content integrity. UI tests cover the manual onboarding path. Simulated recitation events belong only in previews and test targets.
+On Xcode 27.2, that test command passed 18 unit tests and the manual onboarding UI test. Unit tests cover scheduling, attempt classification, hint skipping, and content integrity. Simulated recitation events belong only in previews and test targets. If package resolution hangs on keychain authorization, retry with `-packageAuthorizationProvider netrc`.
 
 ## Asset provenance
 
