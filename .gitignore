@@ -28,4 +28,5 @@ frontend/.angular/
 # Xcode
 ios/**/xcuserdata/
 ios/**/DerivedData/
+ios/.build/
 *.xcuserstate

@@ -42,6 +42,7 @@
 		08B1674520B5D89B5F200F0A /* quran-uthmani.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Wasl/Resources/Content/quran-uthmani.txt"; sourceTree = SOURCE_ROOT; };
 		A7152375BB64BC507C48B919 /* TANZIL-NOTICE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Wasl/Resources/Content/TANZIL-NOTICE.txt"; sourceTree = SOURCE_ROOT; };
 		DF81124806B9B21BC1900269 /* tanzil-quran-data.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "Wasl/Resources/Content/tanzil-quran-data.xml"; sourceTree = SOURCE_ROOT; };
+		5853066411295A92CCF4EDAB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Wasl/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
 		CB061AF191D3DD2D60A19890 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Wasl/Resources/Info.plist"; sourceTree = SOURCE_ROOT; };
 		089A705DF29095DA4A854A29 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A44F6EE4AB56EF7BF265570C /* AppModel.swift */; };
 		E3B81D9D91B033774E31C0B5 /* SessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82E46C023BB11DEE5A672045 /* SessionController.swift */; };
@@ -80,6 +81,7 @@
 		3E0D518FE5E9D81742612D89 /* quran-uthmani.txt in Resources */ = {isa = PBXBuildFile; fileRef = 08B1674520B5D89B5F200F0A /* quran-uthmani.txt */; };
 		BD598C01603E1CC983E2661F /* TANZIL-NOTICE.txt in Resources */ = {isa = PBXBuildFile; fileRef = A7152375BB64BC507C48B919 /* TANZIL-NOTICE.txt */; };
 		1358CEFA18FDFCD8B4E477E6 /* tanzil-quran-data.xml in Resources */ = {isa = PBXBuildFile; fileRef = DF81124806B9B21BC1900269 /* tanzil-quran-data.xml */; };
+		1B654F1F56ED15FA04664B62 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5853066411295A92CCF4EDAB /* Assets.xcassets */; };
 		822456CA46F65ACE953E8FC6 /* XCRemoteSwiftPackageReference "tilawa" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/yazinsai/tilawa";
@@ -149,6 +151,7 @@
 				3E0D518FE5E9D81742612D89,
 				BD598C01603E1CC983E2661F,
 				1358CEFA18FDFCD8B4E477E6,
+				1B654F1F56ED15FA04664B62,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -290,6 +293,7 @@
 				08B1674520B5D89B5F200F0A,
 				A7152375BB64BC507C48B919,
 				DF81124806B9B21BC1900269,
+				5853066411295A92CCF4EDAB,
 				CB061AF191D3DD2D60A19890,
 				00C45FD35CB0F9C5F764F070,
 			);
@@ -339,6 +343,7 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_STRICT_CONCURRENCY = targeted;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 
 			}; name = Debug; };
 		519100F3A2703C51051BB178 = {isa = XCBuildConfiguration; buildSettings = {
@@ -356,6 +361,7 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_STRICT_CONCURRENCY = targeted;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 
 			}; name = Release; };
 		BE2A41AA7F6BF152953F0E1B = {

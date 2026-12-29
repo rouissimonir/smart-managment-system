@@ -30,7 +30,7 @@ Working name: Wasl. Existing Smart Management System files were preserved. App s
 | 3 Content | Hafs imported | 6236 ayahs, 114 surahs, word-map mismatches: 0. Qalun not enabled. |
 | 4 Experience | Partial | Arabic/English strings, dark colors, iPad split view, history deletion. Device contrast, VoiceOver, and snapshots pending. |
 | 5 Support | Implemented locally | StoreKit 2 consumables and local `.storekit` file. Sandbox and App Store Connect pending. |
-| 6 Release | Blocked | No signing credentials, physical devices, teacher review, privacy audit of the built binary, or App Store submission. |
+| 6 Release | Blocked | App icon and export-compliance Info.plist keys are in the project. Signing credentials, physical devices, teacher review, App Store screenshots, privacy audit of a signed binary, and App Store submission are still missing. |
 
 ## Simulator evidence
 
@@ -40,12 +40,16 @@ Working name: Wasl. Existing Smart Management System files were preserved. App s
 - `xcodebuild ... build` succeeded after the iOS compile fixes in `1d90f87`.
 - `xcodebuild ... test` succeeded: 18 unit tests and 1 UI test.
 - `Package.resolved` pins Tilawa 3.0.0.
+- Distribution branch `cursor/wasl-ios-distribution-d4a2`: iPhone 27.2 and iPad 27.2 each passed 18 unit tests and 1 UI test. The built app includes `AppIcon`, `Assets.car`, `CFBundleLocalizations` (`en`, `ar`), and `ITSAppUsesNonExemptEncryption = false`.
+- Unsigned archive to `/tmp/Wasl-unsigned.xcarchive` succeeded with `CODE_SIGNING_ALLOWED=NO`. That archive is not App Store signed.
 
 ## Known failures and blocked checks
 
 - No physical iPhone or iPad is attached, so the first vertical slice on device is unproven.
+- No codesigning identities are installed (`0 valid identities found`), so a signed App Store archive cannot be produced here.
 - Official KFGQPC font download URLs returned HTML, not the font archive. The app falls back to the system Arabic font.
 - Qualified reviewer sign-off is missing. The manifest records that gap and does not invent a reviewer name.
+- App Store screenshots, App Store Connect listing, and agreements are still missing.
 - No accuracy, false-flag, or latency numbers are claimed.
 
 ## Asset checksums

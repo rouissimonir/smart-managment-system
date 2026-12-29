@@ -34,6 +34,7 @@ def main() -> None:
         ROOT / "Wasl/Resources/Content/quran-uthmani.txt",
         ROOT / "Wasl/Resources/Content/TANZIL-NOTICE.txt",
         ROOT / "Wasl/Resources/Content/tanzil-quran-data.xml",
+        ROOT / "Wasl/Resources/Assets.xcassets",
     ]
 
     objects: list[str] = []
@@ -57,6 +58,7 @@ def main() -> None:
             ".json": "text.json",
             ".txt": "text",
             ".xml": "text.xml",
+            ".xcassets": "folder.assetcatalog",
         }[path.suffix]
 
     app_file_ids = [(path, add_file(path, file_type(path))) for path in app_sources]
@@ -278,6 +280,7 @@ def main() -> None:
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_STRICT_CONCURRENCY = targeted;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 """
     configs("Wasl", app_settings, app_settings)
     test_settings = """

@@ -68,6 +68,7 @@ On Xcode 27.2, that test command passed 18 unit tests and the manual onboarding 
 | Tilawa word map | `ref-v6-45.json` | Tanzil text plus Tilawa annotations | Used only to map SDK words onto display tokens |
 | Tilawa SDK and models | yazinsai/tilawa v3.0.0 | MIT for SDK and weights | Pinned; telemetry disabled in the app |
 | Quran typeface | KFGQPC | Publisher license | Not bundled; official file was not retrieved |
+| App icon | Original 1024×1024 artwork in `Assets.xcassets` | Project original | Bundled; App Store marketing screenshots still needed |
 | Qalun text and audio | — | — | Not enabled |
 | Reference recitation | — | — | Not enabled |
 
@@ -79,7 +80,7 @@ These remain blocked until a physical device, signing credentials, and a qualifi
 - Oldest supported iPhone, a recent iPhone, and an iPad: cold start, memory, thermals, 20-minute session.
 - Speaker, wired, and Bluetooth audio, calls, lock screen, and noisy rooms.
 - Teacher-reviewed pilot and false-flag counts. Those numbers are targets, not measurements.
-- App Store Connect products, agreements, signed archive, and App Review notes.
+- App Store Connect products, agreements, signed archive, screenshots, and App Review notes.
 - Qualified review of the Hafs rendering, including shadda, dagger alif, pause signs, and page boundaries.
 
 The app assists revision. It does not certify tajweed or replace a qualified teacher.
