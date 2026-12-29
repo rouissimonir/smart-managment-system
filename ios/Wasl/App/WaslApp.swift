@@ -8,14 +8,16 @@ struct WaslApp: App {
 
     init() {
         let container: ModelContainer
+        let uiTesting = ProcessInfo.processInfo.arguments.contains("-ui-testing")
         do {
-            container = try Persistence.container()
+            container = try Persistence.container(inMemory: uiTesting)
         } catch {
             container = try! Persistence.container(inMemory: true)
         }
         self.container = container
         do {
-            _model = StateObject(wrappedValue: try AppModel(container: container))
+            let loaded = try AppModel(container: container)
+            _model = StateObject(wrappedValue: loaded)
         } catch {
             let fallback = try! AppModel(container: try! Persistence.container(inMemory: true))
             fallback.loadError = String(localized: "The Quran edition could not be loaded.")

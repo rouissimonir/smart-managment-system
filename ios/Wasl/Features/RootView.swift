@@ -40,8 +40,11 @@ struct RootView: View {
 
     private func iPadShell() -> some View {
         NavigationSplitView {
-            List(AppTab.allCases, id: \.self, selection: $model.selectedTab) { tab in
-                Label(tab.title, systemImage: tab.icon)
+            List(selection: selectedTabBinding) {
+                ForEach(AppTab.allCases, id: \.self) { tab in
+                    Label(tab.title, systemImage: tab.icon)
+                        .tag(tab)
+                }
             }
             .navigationTitle("Wasl")
         } detail: {
@@ -52,6 +55,17 @@ struct RootView: View {
             case .settings: SettingsView()
             }
         }
+    }
+
+    private var selectedTabBinding: Binding<AppTab?> {
+        Binding(
+            get: { model.selectedTab },
+            set: { newValue in
+                if let newValue {
+                    model.selectedTab = newValue
+                }
+            }
+        )
     }
 }
 

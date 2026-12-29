@@ -58,8 +58,12 @@ actor TilawaAdapter: RecitationEngine {
             session?.pushAudio(buffer)
         }
         eventTask = Task { [weak self] in
-            for try await event in session.events {
-                await self?.handle(event, segmentID: segmentID)
+            do {
+                for try await event in session.events {
+                    await self?.handle(event, segmentID: segmentID)
+                }
+            } catch {
+                return
             }
         }
         #else

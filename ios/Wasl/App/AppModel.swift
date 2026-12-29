@@ -1,3 +1,4 @@
+import Combine
 import Foundation
 import SwiftData
 import SwiftUI
@@ -15,6 +16,7 @@ final class AppModel: ObservableObject {
     let session: SessionController
     let tips: TipStore
     let edition: EditionBundle
+    private var sessionObservation: AnyCancellable?
 
     init(container: ModelContainer, clock: Clock = SystemClock()) throws {
         let repository = try BundledEditionRepository.loadFromBundle()
@@ -24,7 +26,8 @@ final class AppModel: ObservableObject {
         self.progress = ProgressRepository(context: context, clock: clock)
         let edition = try repository.bundle(for: "hafs-tanzil-uthmani-1.1")
         self.edition = edition
-        self.session = SessionController(edition: edition, progress: progress, clock: clock)
+        let session = SessionController(edition: edition, progress: progress, clock: clock)
+        self.session = session
         self.tips = TipStore(
             persist: { id, product in
                 try ProgressRepository(context: context, clock: clock).persistTip(transactionID: id, productID: product)
@@ -35,6 +38,9 @@ final class AppModel: ObservableObject {
         )
         tips.start()
         languageOverride = progress.preferences().language == "system" ? nil : progress.preferences().language
+        sessionObservation = session.objectWillChange.sink { [weak self] _ in
+            self?.objectWillChange.send()
+        }
     }
 
     var locale: Locale {

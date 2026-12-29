@@ -91,6 +91,7 @@ struct OnboardingView: View {
         prefs.lastSurah = surah
         prefs.lastStartAyah = startAyah
         prefs.lastEndAyah = max(endAyah, startAyah + 1)
+        model.objectWillChange.send()
         model.session.start(
             range: PassageRange(surah: surah, startAyah: startAyah, endAyah: max(endAyah, startAyah + 1)),
             mode: .nextAyah,
