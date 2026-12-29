@@ -69,3 +69,24 @@ jobs:
       - name: Logs on failure
         if: failure()
         run: docker compose --profile demo logs
+
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app
+          xcodebuild -version
+      - name: Resolve packages
+        working-directory: ios
+        run: xcodebuild -resolvePackageDependencies -project Wasl.xcodeproj -scheme Wasl -packageAuthorizationProvider netrc
+      - name: Build
+        working-directory: ios
+        run: xcodebuild -project Wasl.xcodeproj -scheme Wasl -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/wasl-dd build
+      - name: Test
+        working-directory: ios
+        run: |
+          dest=$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')
+          xcodebuild test -project Wasl.xcodeproj -scheme Wasl -destination "platform=iOS Simulator,id=${dest}" -derivedDataPath /tmp/wasl-dd
